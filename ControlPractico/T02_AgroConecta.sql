@@ -210,6 +210,5 @@ GO
 -- =====================================================================
 SELECT * FROM MasterData.Consumers;
 SELECT * FROM MasterData.Products;
-SELECT * FROM Transactions.Orders;
 SELECT * FROM Transactions.OrderDetails;
 GO
